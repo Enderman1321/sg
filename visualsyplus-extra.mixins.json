@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "pl.visualsy.plus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HeldItemRendererMixin",
+    "GameRendererMixin",
+    "ClientWorldMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

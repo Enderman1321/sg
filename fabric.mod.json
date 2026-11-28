@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "visualsy_plus",
+  "version": "${version}",
+  "name": "Visualsy+",
+  "description": "Combat visuals, HUD, transparent ClickGUI, Spotify now-playing bar. /aura config share | load",
+  "authors": ["Visualsy"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.visualsy.plus.VisualsyPlus"] },
+  "mixins": [
+    { "config": "visualsyplus.mixins.json", "environment": "client" },
+    { "config": "visualsyplus-extra.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
